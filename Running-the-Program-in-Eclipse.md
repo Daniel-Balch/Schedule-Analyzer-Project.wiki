@@ -8,4 +8,4 @@
 8. Open FileLoadMainMenu.java.
 9. Compile and run the FileLoadMainMenu class.
 
-For information on how to use the program, see the [user guide](drive.google.com/open?id=0B_E-BijOO-tcckplRVJrYWlPQkk).
+For information on how to use the program, see the [user guide](www.drive.google.com/open?id=0B_E-BijOO-tcckplRVJrYWlPQkk).
