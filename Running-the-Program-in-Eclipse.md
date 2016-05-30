@@ -1,4 +1,3 @@
-# Starting the Program in Eclipse
 1. Download the Eclipse archive file [ExamScheduler.zip](www.github.com/Daniel-Balch/Schedule-Analyzer-Project/blob/master/ExamScheduler.zip).
 2. Open Eclipse, preferably in an empty workspace folder.
 3. In the File menu, click "Import...".
