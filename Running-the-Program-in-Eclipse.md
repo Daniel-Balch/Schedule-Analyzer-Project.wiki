@@ -1,4 +1,4 @@
-1. Download the Eclipse archive file [ExamScheduler.zip](https://github.com/Daniel-Balch/Schedule-Analyzer-Project/blob/master/ExamScheduler.zip).
+1. Download the Eclipse archive file [ExamScheduler.zip](https://github.com/Daniel-Balch/Schedule-Analyzer-Project/blob/master/ExamScheduler.zip) (click the "Raw" button after following the link).
 2. Open Eclipse, preferably in an empty workspace folder.
 3. In the File menu, click "Import...".
 4. In the "General" category in the import source list, select "Existing Projects into Workspace" and click Next.
